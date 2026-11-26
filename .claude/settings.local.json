@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import secrets; print\\(secrets.token_hex\\(32\\)\\)\")",
+      "Bash(pip install:*)",
+      "Bash(./venv/Scripts/pip install:*)",
+      "Bash('c:\\\\Users\\\\willi\\\\OneDrive\\\\Documentos\\\\2025\\\\06 - Junio\\\\Proyectos paginas\\\\GestorPPL terminado\\\\venv\\\\Scripts\\\\pip.exe' install bcrypt Flask-Limiter)",
+      "Bash(./venv/Scripts/python.exe -m pip install bcrypt Flask-Limiter)",
+      "Bash(../venv/Scripts/python.exe -c \":*)",
+      "Bash(./venv/Scripts/python.exe -m pip install mysql-connector-python)",
+      "Bash(grep -r \"AuthContext\\\\|permisos\\\\|login\" '/c/Users/willi/OneDrive/Documentos/2025/06 - Junio/Proyectos paginas/GestorPPL terminado/src' --include=*.jsx --include=*.js -l)"
+    ]
+  }
+}
